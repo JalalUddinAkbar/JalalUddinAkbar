@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Jalal Uddin Akbar — Medical Imaging AI" width="100%" />
+  <img src="./assets/banner.svg" alt="Jalal Uddin Md Akbar — Medical Imaging AI" width="100%" />
 </p>
 
 <p align="center">
