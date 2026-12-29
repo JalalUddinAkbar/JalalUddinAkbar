@@ -52,7 +52,6 @@ jalal = {
 
 | Project | What it is |
 |---|---|
-| [**Interactive 3D personal site**](https://jalaluddinakbar.github.io/) | A live chest PET/CT demo — watch breathing misalign a scan, then AI registration lock the lesion into place. Drag to rotate, scrub the alignment slider, toggle CT/PET/Lesion layers |
 | [**PAGaN-GAN**](https://github.com/JalalUddinAkbar/PAGaN-GAN) | Generative modeling research code and notebooks |
 
 ### 🛠️ Tools I use
